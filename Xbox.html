@@ -101,7 +101,7 @@
 				menu.style.display = menu.style.display === "block" ? "none" : "block";
 			}
 
-			fetch("../products.json")
+			fetch("products.json")
 				.then((response) => response.json())
 				.then((data) => {
 					renderProducts("xbox", data.xbox);
