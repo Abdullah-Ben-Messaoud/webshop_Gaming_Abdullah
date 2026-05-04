@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="de">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>GameShop - Spiel 3</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<header>
+			<h1>GameShop</h1>
+			<nav>
+				<button id="burger-menu-btn" onclick="toggleMenu()">☰</button>
+				<ul id="nav-menu" style="display: none">
+					<li><a href="index.html">Home</a></li>
+					<li><a href="konsolen.html">Konsolen</a></li>
+					<li><a href="merchandise.html">Merchandise</a></li>
+					<li><a href="zubehoer.html">Zubehör</a></li>
+					<li><a href="physische-spiele.html">Physische Spiele</a></li>
+					<li><a href="anderes.html">Anderes</a></li>
+				</ul>
+			</nav>
+		</header>
+
+		<div class="search-panel">
+			<form
+				id="site-search-form"
+				class="search-form"
+				onsubmit="
+					event.preventDefault();
+					applySearch();
+				"
+			>
+				<input
+					id="site-search-input"
+					type="search"
+					placeholder="Suche Produkte, Spiele und Zubehör..."
+				/>
+				<select id="site-filter-category">
+					<option value="">Alle Kategorien</option>
+					<option value="xbox">Xbox</option>
+					<option value="playstation">PlayStation</option>
+					<option value="nintendo">Nintendo</option>
+					<option value="konsolen">Konsolen</option>
+					<option value="Zubehör">Zubehör</option>
+				</select>
+				<select id="site-filter-price">
+					<option value="">Alle Preise</option>
+					<option value="low">Unter 40 CHF</option>
+					<option value="mid">40–60 CHF</option>
+					<option value="high">Über 60 CHF</option>
+				</select>
+				<button type="submit">Suchen</button>
+			</form>
+			<p class="search-hint">
+				Filtere Produkte direkt nach Name, Kategorie oder Preisklasse.
+			</p>
+		</div>
+
+		<main>
+			<section id="nintendo">
+				<h3>Nintendo</h3>
+				<div class="products-grid" id="nintendo-products"></div>
+			</section>
+		</main>
+
+		<footer>
+			<div class="footer-content">
+				<p>&copy; 2026 GameShop. Alle Rechte vorbehalten.</p>
+				<div>
+					<p class="newsletter-text">
+						<strong>Newsletter abonnieren</strong><br />Bleibe informiert über
+						neue Produkte, Angebote und exklusive Deals.
+					</p>
+					<form
+						class="newsletter-form"
+						onsubmit="
+							event.preventDefault();
+							subscribeNewsletter();
+						"
+					>
+						<input
+							id="newsletter-email"
+							type="email"
+							placeholder="E-Mail eingeben"
+							required
+						/>
+						<button type="submit">Anmelden</button>
+					</form>
+					<p class="newsletter-disclaimer">
+						Mit der Anmeldung bestätigst du, dass wir dir gelegentlich E-Mails
+						zu Angeboten schicken dürfen.
+					</p>
+				</div>
+			</div>
+		</footer>
+
+		<script>
+			function toggleMenu() {
+				const menu = document.getElementById("nav-menu");
+				menu.style.display = menu.style.display === "block" ? "none" : "block";
+			}
+
+			fetch("../products.json")
+				.then((response) => response.json())
+				.then((data) => {
+					renderProducts("nintendo", data.nintendo);
+				})
+				.catch((error) => console.error("Error loading products:", error));
+
+			function renderProducts(category, products) {
+				const container = document.getElementById(category + "-products");
+
+				products.forEach((product) => {
+					const card = document.createElement("div");
+					card.className = "product-card nintendo-card";
+					card.dataset.category = category;
+
+					const imagePath =
+						product.image && product.image.trim() !== ""
+							? product.image
+							: "images/placeholder.jpg";
+
+					card.innerHTML = `
+						<a href="detail.html?console=${category}&id=${product.id}" class="product-link">
+							<div class="product-image-wrapper">
+								<img src="${imagePath}" alt="${product.name}" class="product-image">
+								<span class="corner-text">Details</span>
+							</div>
+
+							<h4>${product.name}</h4>
+							<p class="product-price">Preis: CHF ${product.price}</p>
+						</a>
+					`;
+
+					container.appendChild(card);
+				});
+			}
+			function applySearch() {
+				const query =
+					document
+						.getElementById("site-search-input")
+						?.value.trim()
+						.toLowerCase() || "";
+				const category =
+					document.getElementById("site-filter-category")?.value || "";
+				const price = document.getElementById("site-filter-price")?.value || "";
+				const cards = document.querySelectorAll(".product-card");
+				const hint = document.querySelector(".search-hint");
+
+				if (!cards.length) {
+					if (hint)
+						hint.textContent =
+							"Diese Seite enthält derzeit keine Produktliste zum Filtern.";
+					return;
+				}
+
+				let visibleCount = 0;
+				cards.forEach((card) => {
+					const title =
+						card.querySelector("h4")?.textContent.toLowerCase() || "";
+					const priceText =
+						card
+							.querySelector(".product-price")
+							?.textContent.replace(/[^0-9.,]/g, "")
+							.replace(",", ".") || "0";
+					const value = parseFloat(priceText) || 0;
+					let visible = true;
+
+					if (query && !title.includes(query)) visible = false;
+					if (price === "low" && value >= 40) visible = false;
+					if (price === "mid" && (value < 40 || value > 60)) visible = false;
+					if (price === "high" && value <= 60) visible = false;
+
+					if (category && category !== "") {
+						const cardCategory = card.dataset.category?.toLowerCase() || "";
+						if (
+							cardCategory !== category.toLowerCase() &&
+							!title.includes(category.toLowerCase())
+						) {
+							visible = false;
+						}
+					}
+
+					card.style.display = visible ? "flex" : "none";
+					if (visible) visibleCount++;
+				});
+
+				if (hint) {
+					hint.textContent = visibleCount
+						? `Gefundene Produkte: ${visibleCount}`
+						: "Keine Produkte gefunden. Probiere andere Filter oder ändere den Suchbegriff.";
+				}
+			}
+
+			function subscribeNewsletter() {
+				const emailField = document.getElementById("newsletter-email");
+				const email = emailField?.value.trim();
+				if (!email) return;
+				alert(
+					`Danke! Die Anmeldung mit ${email} wurde gespeichert. Wir halten dich über News und Angebote auf dem Laufenden.`,
+				);
+				if (emailField) emailField.value = "";
+			}
+		</script>
+	</body>
+</html>

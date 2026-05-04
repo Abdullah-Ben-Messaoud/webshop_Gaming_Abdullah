@@ -1,0 +1,319 @@
+{
+	"xbox": [
+		{
+			"id": 1,
+			"name": "Halo Infinite",
+			"price": 59.99,
+			"description": "<b>Kampagne</b>: <br> Alle Hoffnung scheint verloren, das Schicksal der Menschheit hängt an einem seidenen Faden und der Master Chief muss sich seinem bisher skrupellosesten Widersacher stellen. Lege die Panzerung des größten Helden der Menschen an, erlebe ein episches Abenteuer und erforsche den riesigen Halo-Ring.<br><br><b>Multiplayer</b>:<br>Legendärer Multiplayer für alle!<br>Halos gefeierter Multiplayer ist zurück, modernisiert und kostenlos spielbar! Dank saisonaler Aktualisierungen entwickelt sich das Spiel immer weiter und bietet einzigartige Events, neue Spielmodi und Karten sowie Inhalte für die Community.<br><br><b>Arena</b>:<br>Halo kehrt zu seinen Wurzeln zurück und überzeugt mit gleichen Startbedingungen für alle, auf der Karte verteilter Ausrüstung und Gruppen mit 4 Spielern. Freue dich auf das ultimative Arena-Shooter-Erlebnis.<br><br><b>Schlacht mit großen Teams</b>:<br>Kombiniere eine Vielzahl von Waffen, Fahrzeugen und Ausrüstung, und probiere unzählige Kampfstrategien aus. Erlebe das Chaos und den Spielspaß großer Schlachten und reize die Halo-Sandbox komplett aus.<br><br><b>Dein persönlicher Spartan</b>:<br>Dank des umfassenden Anpassungssystems kannst du deinen Spartan individuell gestalten. Spiele die Kampagne oder den Multiplayer und entdecke oder verdiene neue kosmetische Inhalte. Oder kaufe einen Battle Pass, der nie abläuft, und schalte neue Inhalte in deinem Tempo frei, um sogar noch mehr kosmetische Belohnungen zu erhalten.<br><br><b>Konsolengenerations- und plattformübergreifendes Spiel</b>:<br>Halo Infinite bietet sowohl auf der Xbox One als auch auf der neueren Konsolenfamilie und dem PC eine unglaubliche Spielerfahrung mit atemberaubender Grafik in 4K und plattformübergreifendem Gaming der Extraklasse. Auf Xbox Series X und unterstützten PCs kannst du dich über verbesserte Funktionen freuen, darunter 120 Bilder pro Sekunde und extrem kurze Ladezeiten der nächsten Generation für ein nahtloses Spielerlebnis.*<br>*Bis zu 120 Bilder pro Sekunde und 4K Ultra HD nur auf Xbox Series X-Konsolen und kompatiblen PCs in Kombination mit unterstützten Karten und Spielmodi verfügbar; kompatibler Fernseher oder Monitor benötigt.",
+			"image": "images/halo-infinite.jpg",
+			"images": [
+				"images/halo-infinite.jpg",
+				"images/halo-infinite2.jpg",
+				"images/halo-infinite3.jpg",
+				"images/halo-infinite4.jpg"
+			]
+		},
+		{
+			"id": 2,
+			"name": "Forza Horizon 5",
+			"price": 69.99,
+			"description": "Das Forza Horizon 5: Premium Add-Ons Bundle bietet eine umfassende Erweiterung des beliebten Sim-Racing-Spiels und ermöglicht den Spieler*innen, ihre Erfahrung in der offenen Spielwelt von Forza Horizon 5 zu vertiefen. Dieses Bundle enthält eine Vielzahl von zusätzlichen Inhalten, die es ermöglichen, neue Fahrzeuge, Herausforderungen und Spielmodi zu entdecken. Die Erweiterungen sind speziell für die Xbox-Plattformen konzipiert und bieten sowohl Einzelspieler- als auch Online-Multiplayer-Optionen. Spieler*innen können sich auf eine dynamische und lebendige Spielumgebung freuen, die durch regelmässige Updates und neue Inhalte bereichert wird. Die Benutzeroberfläche und die Spielmechanik sind benutzerfreundlich gestaltet, sodass sowohl erfahrene Spieler*innen als auch Neueinsteiger*innen schnell in das Spiel eintauchen können. Das Bundle ist in deutscher Sprache verfügbar und bietet eine Vielzahl von Möglichkeiten, um das Spielerlebnis individuell zu gestalten.",
+			"image": "images/Forza-Horizon.jpg",
+			"images": [
+				"images/Forza-Horizon.jpg",
+				"images/Forza-Horizon2.jpg",
+				"images/Forza-Horizon3.jpg",
+				"images/Forza-Horizon4.jpg"
+			]
+		},
+		{
+			"id": 3,
+			"name": "Elden Ring",
+			"price": 49.99,
+			"description": "Die Goldene Ordnung ist zerbrochen. Erhebe dich, Geschändeter, und lass dich von der Gnade leiten, um die Macht des Elden Rings zu entfalten und ein Elden-Lord in den Zwischenlanden zu werden.<br><br>Elden Ring, entwickelt von FromSoftware Inc. und produziert von BANDAI NAMCO Entertainment Inc., ist ein Fantasy-Action-RPG und das bisher grösste Spiel von FromSoftware, das in einer Welt voller Geheimnisse und Gefahren spielt.<br><br>In den Zwischenlanden, die von Königin Marika der Ewigen regiert werden, wurde der Elden Ring, die Quelle des Erdtbaums, zerschmettert. Marikas Nachkommen, allesamt Halbgötter, beanspruchten die Fragmente des Elden Rings, bekannt als die Grossen Runen, und der wahnsinnige Makel ihrer neu gewonnenen Stärke löste einen Krieg aus: Die Zerschlagung. Ein Krieg, der die Abkehr vom Höheren Willen bedeutete.<br><br>Und nun wird die Führung der Gnade zu den Geschändeten gebracht, die von der Gnade des Goldes verachtet und aus den Zwischenlanden verbannt wurden. Ihr Toten, die ihr noch lebt, eure Gnade längst verloren, folgt dem Pfad zu den Zwischenlanden jenseits des nebligen Meeres, um vor dem Elden Ring zu stehen. Und werdet der Elden-Lord.",
+			"image": "images/elden-ring.jpg",
+			"images": [
+				"images/elden-ring.jpg",
+				"images/elden-ring2.jpg",
+				"images/elden-ring3.jpg",
+				"images/elden-ring4.jpg"
+			]
+		},
+		{
+			"id": 4,
+			"name": "Black ops 6",
+			"price": 39.99,
+			"description": "Black Ops 6, entwickelt von Treyarch und Raven, ist ein Spionage-Actionthriller, der in den frühen 90er Jahren angesetzt ist, einer Zeit des Umbruchs in der globalen Politik, gezeichnet vom Ende des Kalten Kriegs und dem Aufstieg der Vereinigten Staaten als einzige Supermacht. Eine unfassbare Geschichte und ohne Bindung an die Regeln des Kampfes - so ist nur Black Ops.<br>Die Kampagne von Black Ops 6 bietet dynamisches, sich stetig änderndes Gameplay voller unterschiedlichster Spielorte mit Blockbuster-Actionsequenzen und adrenalingeladenen Momenten, hochriskanten Überfällen und geheimnisumwitterten Spionagetätigkeiten.<br>Im klassenbesten Mehrspieler-Erlebnis können die Spieler:innen ihre Fähigkeiten direkt zum Start auf 16 neuen Karten testen, darunter 12 standardmässige 6v6-Karten und 4 Karten, auf denen 2v2 oder 6v6 gespielt werden kann.<br>Black Ops 6 stellt ausserdem die epische Rückkehr des rundenbasierten Zombies-Modus dar, der Fanfavorit, bei dem Spieler:innen Horden der Untoten ausschalten - zum Start auf zwei brandneuen Karten. Nach der Veröffentlichung können sich Spieler:innen auf noch mehr packende Karten und bahnbrechende Spielerlebnisse in den Modi Mehrspieler und Zombies freuen.",
+			"image": "images/black-ops.jpg",
+			"images": [
+				"images/black-ops.jpg",
+				"images/black-ops2.jpg",
+				"images/black-ops3.jpg",
+				"images/black-ops4.jpg"
+			]
+		},
+		{
+			"id": 5,
+			"name": "Minecraft Dungeons",
+			"price": 29.99,
+			"description": "Erlebe die ganze Geschichte von Minecraft Dungeons vom Anfang bis zum Ende!<br><br>Kämpfe dich durch ein brandneues Action-Abenteuerspiel, inspiriert von klassischen Dungeon-Crawlern und das alles im Minecraft-Universum! Spiele mit bis zu vier Freunden, oder du kannst den Dungeons allein entgegentreten. Erlebe die komplette Geschichte von Minecraft Dungeons von Anfang bis Ende! Bekämpfe ikonische Mobs, mache dich zu Missionen auf, bei denen Schätze auf dich warten und sammle legendäre Gegenstände, während du das Rätsel um Arch-Illager und den Orb of Dominance löst.<br><br><b>Mehr Power</b><br><br>Schalte dutzende, einzigartige Gegenstände und Waffenverzauberungen für verheerende Angriffe frei. Kämpfe in diesem brandneuen, von klassischen Dungeon-Crawlern inspirierten Action-Adventure-Spiel gegen neue, fiese Mobs.<br><br><b>Epische Mission</b><br><br>Sei mutig und verrückt und erkunde diese schöne Welt voller Blöcke. Jeder Abenteurer muss gut vorbereitet sein. Erkunde Level voller Schätze in diesem Abenteuer, in dem du den bösen Erz-Illager besiegen müsst!<br><br><b>Multiplayer</b><br><br>Bis zu vier Spieler können sich zusammenschließen und gemeinsam lokal oder online im Coop-Modus kämpfen.<br><br><b>Ultimate Edition:</b><br><br><ul><li><b>Minecraft Dungeons Basisspiel</b></li><li><b>Der Dschungel erwacht DLC:</b> Nur du kannst die wachsende Bedrohung im Dschungel bekämpfen und diese grünen Wälder von einer mysteriösen Macht befreien. Der Weg ist gespickt mit Gefahren – neue Feinde und gefährliche Rätsel lauern in den Schatten.</li><li><b>Schleichender Winter DLC:</b> Ein schleichender Winter überzieht das Land unaufhaltsam – und im Auge des Sturms befindet sich der Gruselige Geist.</li><li><b>Heulende Gipfel DLC:</b> Eine seltsame Macht hat die einst einsamen Gipfel korrumpiert und will nun die Welt verderben.</li><li><b>Flammen des Nether DLC:</b> Reise in sechs neuen Missionen ins Herz des Nether und entdecke neue Ausrüstung.</li><li><b>Versteckte Tiefen DLC:</b> Tauche in ein Unterwasser-Abenteuer voller Gefahren und Schätze ein.</li><li><b>Hallende Leere DLC:</b> Erlebe das große Finale und stelle dich neuen Herausforderungen.</li><li><b>Hero DLC:</b> Enthält ein Heldencape, zwei Spieler-Skins und ein Begleiter-Huhn.</li></ul>",
+			"image": "images/minecraft-dungeons.jpg",
+			"images": [
+				"images/minecraft-dungeons.jpg",
+				"images/minecraft-dungeons2.jpg",
+				"images/minecraft-dungeons3.jpg",
+				"images/minecraft-dungeons4.jpg"
+			]
+		}
+	],
+	"playstation": [
+		{
+			"id": 1,
+			"name": "The Last of Us Part II",
+			"price": 59.99,
+			"description": "Erlebe Ellies und Abbys emotionale Reisen als Remaster für PS5®.<br><br>Spiele den Titel, der über 300 Auszeichnungen als Spiel des Jahres gewonnen hat, in einer überarbeiteten Version für die PlayStation®5-Konsole. Erlebe die Geschichte von Ellie und Abby neu oder spiele sie zum ersten Mal – jetzt mit grafischen Verbesserungen, neuen Spielmodi wie dem Roguelike-Überlebensmodus \"Kein Zurück\", vollständiger Integration des DualSense™ Wireless-Controllers und vielem mehr.<br><br>Fünf Jahre nach ihrer gefährlichen Reise durch ein postapokalyptisches Setting der Vereinigten Staaten haben sich Ellie und Joel in Jackson, Wyoming niedergelassen. Hier leben sie jetzt inmitten einer lebendigen Gemeinschaft von Überlebenden in Frieden und Harmonie – trotz der immerzu präsenten Bedrohung durch die Infizierten und andere verzweifelte Überlebende von aussen. Als jedoch ein gewaltsamer Vorfall das friedliche Zusammenleben zerstört, macht sich Ellie auf eine erbarmungslose und brutale Jagd nach Gerechtigkeit.<br><br>Erlebe eine Reihe von technischen Verbesserungen, durch die The Last of Us Part II Remastered das ultimative Spielerlebnis für die von der Kritik gefeierte Geschichte von Ellie und Abby bietet.<br><br><b>Native PS5-Verbesserungen</b><br><br>The Last of Us Part II Remastered wurde für PS5 entwickelt und verbessert das ursprüngliche PS4-Spiel auf Weisen, die zuvor nicht möglich waren. Die visuelle Leistung bietet eine verbesserte Grafik mit nativer 4K-Ausgabe [1] im Wiedergabetreue-Modus, hochskaliert von 1440p auf 4K im Leistung-Modus und eine unbegrenzte Bildfrequenz-Option für TVs, die VRR unterstützen. The Last of Us Part II Remastered bietet ausserdem verbesserte Ladezeiten, damit du dich direkt wieder in die Action stürzen kannst. Beschreibende Audiokommentare und \"Sprache zu Vibration\" sind jetzt Teil der Barrierefreiheitsfunktionen.<br><br><b>\"Kein Zurück\" – Ein Roguelike-Überlebensmodus</b><br><br>Erlebe packende Kämpfe in einem brandneuen Modus! Überlebe in jedem Durchlauf so lange wie möglich, während du deinen Weg durch eine Reihe von zufälligen Begegnungen mit verschiedenen Gegnern und unvergesslichen Orten wählst, der in spannenden Bosskämpfen gipfelt.<br><br>Einzigartige Gameplay-Modifikatoren bieten neue und unerwartete Herausforderungen, während du kämpfst, um verschiedene Begegnungstypen zu bestehen. Spiele verschiedene Charaktere, darunter Dina, Jesse, Lev, Tommy und viele mehr [2], jeder mit einzigartigen Charakterzügen, und schalte im Verlauf Designs frei.<br><br><b>Neue Möglichkeiten, zu spielen</b><br><br>Tauche noch tiefer in dieses Abenteuer ein und erfahre, wie das Originalspiel entstanden ist. In „Verlorene Level“ kannst du frühe Entwicklungsversionen von drei neuen Levels erkunden: Kanalisation, Jackson-Gruppe und Wildschweinjagd. Freu dich auf Entwickler-Kommentare über die Entwicklung.<br><br>Entfalte dein musikalisches Potenzial im Modus \"Gitarre frei spielen\", oder spiele den Schnelllauf-Modus und reiche deine Bestzeiten ein. Nutze den Fotomodus mit dynamischer Beleuchtung, \"Einzelbild vor\" und neuen Optionen.<br><br>The Last of Us Part II Remastered bietet ausserdem neue freischaltbare Charakter- und Waffendesigns.<br><br><b>Grafische Verbesserungen und DualSense™ Unterstützung</b><br><br>Die wunderschöne, aber gefährliche Welt erwacht auf PS5 zu neuem Leben. Verbesserungen bei Texturen, Schatten, Animationen und mehr sorgen für ein intensiveres Erlebnis. Das haptische Feedback und die adaptiven Trigger des DualSense™ Controllers lassen jede Waffe einzigartig wirken.<br><br>[1] Für 4K ist ein 4K-Bildschirm erforderlich.<br><br>[2] Freischaltung durch Spielfortschritt.",
+			"image": "images/lastofus.jpg",
+			"images": [
+				"images/lastofus.jpg",
+				"images/lastofus2.jpg",
+				"images/lastofus3.jpg",
+				"images/lastofus4.jpg"
+			]
+		},
+		{
+			"id": 2,
+			"name": "Spider-Man: Miles Morales",
+			"price": 34.99,
+			"description": "Erlebe den Aufstieg von Miles Morales – meistere als aufstrebender Held unglaubliche, explosive Kräfte, um ein ganz neuer Spider-Man zu werden.Das neueste Abenteuer im Spider-Man-Universum weiß mit einer brandneuen Story aufzuwarten. Spieler erleben darin den Aufstieg von Miles Morales, dem es gelingt, mithilfe neuer Superkräfte sein eigener Spider-Man zu werden. Dank der ultraschnellen SSD der PS5 bewegen sich Spieler fast ohne Ladezeiten in atemberaubender Geschwindigkeit durch Marvel’s New York City und erleben mit dem DualSense Wireless-Controller auch haptisch, wie sich Miles durch die Häuserschluchten schwingt, Schläge austeilt, Netzfäden schießt und seine Gegner mit Venom Blasts das Fürchten lehrt. Detaillierte Charaktermodelle und verbesserte Grafik im Spiel lassen die Abenteuer von Miles Morales als Spider-Man noch realistischer erscheinen.Die Ultimate Edition beinhaltet neben Marvel's Spider-Man: Miles Morales einen Download-Code für Marvel’s Spider-Man: Remastered. Der Spieler ist hier in der Lage die komplette Story bis zum jetzigen Punkt zu erleben - inklusive der drei Marvel’s Spider-Man: Die Stadt, die niemals schläft DLCs.",
+			"image": "images/spiderman.jpg",
+			"images": [
+				"images/spiderman.jpg",
+				"images/spiderman2.jpg",
+				"images/spiderman3.jpg",
+				"images/spiderman4.jpg"
+			]
+		},
+		{
+			"id": 3,
+			"name": "God of War Ragnarök",
+			"price": 49.99,
+			"description": "Kratos und Atreus brechen zu einer mythischen Reise auf, um Antworten und Verbündete zu finden, bevor Ragnarök hereinbricht.<br><br>Santa Monica Studio präsentiert die Fortsetzung des von den Kritikern gefeierten God of War (2018). Kratos und Atreus müssen jede der neun Welten bereisen, um Antworten zu finden, während sie sich auf die prophezeite Schlacht vorbereiten, die das Ende der Welt einläuten soll.<br><br>Gemeinsam müssen Kratos und Atreus tief in die neun Welten vordringen, um Antworten zu finden, während sich die Streitkräfte Asgards auf den Krieg vorbereiten. Auf ihrem Weg erkunden sie atemberaubende mythische Landschaften, versammeln Verbündete aus allen Welten und stellen sich furchterregenden Gegnern wie nordischen Göttern und Monstern.<br><br>Während die Bedrohung durch Ragnarök immer näher rückt, müssen sich Kratos und Atreus zwischen der Sicherheit ihrer Familie und der Sicherheit der Welten entscheiden ...<br><br><b>Die das Schicksal brechen</b><br><br>Atreus ist auf der Suche nach Wissen, das ihm helfen soll, die Bedeutung von \"Lokis\" Prophezeiung und seine Rolle in Ragnarök zu verstehen. Kratos muss sich entscheiden, ob er sich weiterhin von der Angst, seine Fehler zu wiederholen, gefangen halten lassen will, oder ob er sich daraus befreit, um für Atreus der Vater zu sein, den er braucht.<br><br><b>Kriegswaffen</b><br><br>Die Leviathanaxt, die Chaosklingen und der Wächterschild kehren zurück und reihen sich in ein ganzes Arsenal neuer Fähigkeiten ein, die Kratos und Atreus zur Verfügung stehen. Kämpfe gegen Götter und Monster aus allen neun Welten stellen Kratos' gnadenlose Spartaner-Fähigkeiten auf eine nie dagewesene Probe, während er versucht, seine Familie zu beschützen.<br><br><b>Erkunde die Welten</b><br><br>Reise durch gefährliche und atemberaubende Landschaften und stell dich den verschiedensten feindlichen Kreaturen, Monstern und nordischen Göttern, während Kratos und Atreus nach Antworten und Verbündeten suchen.",
+			"image": "images/gow.jpg",
+			"images": [
+				"images/gow.jpg",
+				"images/gow2.jpg",
+				"images/gow3.jpg",
+				"images/gow4.jpg"
+			]
+		},
+		{
+			"id": 4,
+			"name": "Horizon Forbidden West",
+			"price": 39.99,
+			"description": "Ein episches Action-RPG-Abenteuer.<br><br>Begleite Aloy auf ihrer Reise in den Verbotenen Westen – ein majestätisches, aber gefährliches Grenzland, in dem sich geheimnisvolle neue Bedrohungen verbergen.<br><br>Erkunde fremde Länder, bekämpfe größere und Ehrfurcht gebietende Maschinen und begegne erstaunlichen neuen Stämmen, wenn du in die in ferner Zukunft liegende Postapokalypse von Horizon zurückkehrst.<br><br>Das Land stirbt. Grauenhafte Stürme und eine unaufhaltsame Plage suchen die verstreuten Überreste der Menschheit heim, während Furcht einflößende neue Maschinen an den Grenzen umherstreifen. Das Leben auf der Erde steuert auf eine erneute Auslöschung zu und niemand weiß, warum.<br><br>Es liegt an Aloy, die Geheimnisse, die hinter diesen Gefahren lauern, zu enthüllen und Ordnung und Gleichgewicht in der Welt wiederherzustellen. Auf ihrem Weg muss sie mit alten Freunden zusammenarbeiten, Allianzen mit neuen kriegerischen Fraktionen eingehen und das Vermächtnis der fernen Vergangenheit entschlüsseln – und dabei einem neuen und scheinbar unbesiegbaren Feind immer einen Schritt voraus sein.<br><br><b>Stelle dich einer weitläufigen, offenen Welt</b><br><br>Entdecke fremde Länder, neue Gegner, vielfältige Kulturen und eindrucksvolle Charaktere.<br><br><b>Ein majestätisches Grenzland</b><br><br>Erkunde die üppigen Wälder, versunkenen Städte und gewaltigen Berge in einem Amerika der fernen Zukunft.<br><br><b>Trotze neuen Gefahren</b><br><br>Greife in strategischen Kämpfen gewaltige Maschinen und berittene menschliche Gegner an, indem du Waffen, Ausrüstung und Fallen nutzt, die du aus gewonnenen Teilen hergestellt hast.<br><br><b>Decke schockierende Geheimnisse auf</b><br><br>Enthülle die Geheimnisse, die hinter dem bevorstehenden Zusammenbruch der Erde stehen, und bringe ein verstecktes Kapitel aus der fernen Vergangenheit ans Licht ... eines, das Aloy auf ewig verändern wird.<br><br><b>PlayStation 5™-Features</b><br><br><b>Kurze Ladezeiten</b><br><br>Nutze die Schnellreise-Funktion, um die Karte zu bereisen, und kehre dank der ultraschnellen SSD und kurzen Ladezeiten der PS5-Konsole fast sofort ins Spiel zurück.<br><br><b>Überragende Grafik</b><br><br>Erlebe die riesige Welt von Horizon Forbidden West in atemberaubender 4K-Auflösung und HDR.* Von Berggipfeln bis hin zu den kleinsten Blättern wird alles unglaublich detailliert dargestellt, obwohl die Spielwelt so gigantisch ist. Der Performance-Modus mit einer Zielbildrate von 60 FPS verbessert die Flüssigkeit von Bewegungen, Animationen und der Steuerung noch weiter.<br><br><b>Haptisches Feedback</b><br><br>Erlebe jeden Kampf von Aloy dank des haptischen Feedbacks des DualSense™ Wireless-Controllers hautnah. Fühle die Grashalme, die du bei einem Angriff aus der Verstohlenheit heraus berührst, die Schläge, die du gegen Maschinen sowie gepanzerte Menschen richtest, und die Wucht ihrer Angriffe aus verschiedenen Richtungen, denen du auszuweichen versuchst.<br><br><b>Adaptive Trigger</b><br><br>Tauche tiefer als je zuvor in die Spielwelt ein, wenn du über die adaptiven Trigger des DualSense Wireless-Controllers mit verschiedenen Objekten interagierst. Fühle die Spannung in der Sehne deines Bogens, den Zug deines neuen Greifhakens und den Widerstand der Trigger bei schweren Stammes- und Mechanikwaffen.<br><br><b>Tempest 3D AudioTech bei kompatiblen Kopfhörern</b><br><br>Hör dir an, wie die Landschaft von Horizon Forbidden West um dich herum zum Leben erwacht – mit der Tempest 3D AudioTech der PS5-Konsole. Lausche, wie die Vegetation im Wind rauscht, Vögel über dir durch die Luft fliegen und riesige Maschinen unter dir im Wasser schwimmen, während du dein Umfeld voller Wildtiere und Maschinen erkundest.<br><br>* Für das Spielen mit 4K-Auflösung ist ein kompatibler 4K-Fernseher oder -Bildschirm erforderlich.",
+			"image": "images/horizon.jpg",
+			"images": [
+				"images/horizon.jpg",
+				"images/horizon2.jpg",
+				"images/horizon3.jpg",
+				"images/horizon4.jpg"
+			]
+		},
+		{
+			"id": 5,
+			"name": "Ghost of Tsushima",
+			"price": 39.99,
+			"description": "Ein episches Samurai-Abenteuer in einer offenen Welt.<br><br>Erlebe die Geschichte von Jin Sakai, einem der letzten überlebenden Samurai auf der Insel Tsushima. Nachdem die mongolische Invasion sein Zuhause verwüstet hat, muss Jin alles hinter sich lassen, woran er glaubt, um sein Volk zu retten und die Insel zurückzuerobern.<br><br>Erkunde die wunderschöne, aber vom Krieg gezeichnete Insel Tsushima. Von dichten Wäldern über goldene Felder bis hin zu verschneiten Bergen bietet die offene Welt zahlreiche Geheimnisse, Gefahren und Geschichten, die darauf warten, entdeckt zu werden.<br><br>Während die Mongolen immer weiter vorrücken, steht Jin vor einer schweren Entscheidung: Bleibt er dem ehrenhaften Weg der Samurai treu oder nutzt er neue, unkonventionelle Methoden, um seine Feinde zu besiegen und sein Volk zu schützen?<br><br><b>Der Weg des Samurai</b><br><br>Stelle dich deinen Gegnern im direkten Kampf und nutze präzise Schwerttechniken, um deine Feinde ehrenhaft zu besiegen. Meistere verschiedene Kampfhaltungen und perfektioniere deine Fähigkeiten, um selbst die stärksten Krieger zu überwinden.<br><br><b>Werde zum Geist</b><br><br>Nutze Heimlichkeit, Täuschung und überraschende Angriffe, um deine Gegner auszuschalten. Schleiche durch feindliche Lager, lenke Gegner ab und greife aus dem Schatten an, um deine Chancen im Kampf zu erhöhen.<br><br><b>Eine lebendige offene Welt</b><br><br>Folge dem Wind, entdecke versteckte Orte und begegne einzigartigen Charakteren, die ihre eigenen Geschichten erzählen. Jede Entscheidung bringt dich tiefer in die Welt von Tsushima und formt deinen Weg als Krieger.<br><br><b>Epische Kämpfe und Duelle</b><br><br>Stelle dich mächtigen Gegnern in intensiven Duellen, bei denen Timing und Präzision entscheidend sind. Jeder Kampf fordert deine Fähigkeiten und bringt dich näher an dein Schicksal.<br><br><b>Die Insel retten</b><br><br>Verbünde dich mit neuen Verbündeten, befreie Dörfer und stelle dich der mongolischen Armee, um Tsushima Schritt für Schritt zurückzuerobern und dein Volk zu retten.",
+			"image": "images/goatoftsushima.jpg",
+			"images": [
+				"images/goatoftsushima.jpg",
+				"images/goatoftsushima2.jpg",
+				"images/goatoftsushima3.jpg",
+				"images/goatoftsushima4.jpg"
+			]
+		}
+	],
+	"nintendo": [
+		{
+			"id": 1,
+			"name": "The Legend of Zelda: Breath of the Wild",
+			"price": 59.99,
+			"description": "Ein episches Open-World-Abenteuer voller Freiheit und Entdeckungen.<br><br>Erwache als Link nach einem hundertjährigen Schlaf und entdecke das Königreich Hyrule, das von der mysteriösen Macht Ganon verwüstet wurde. Ohne Erinnerungen musst du deine Vergangenheit rekonstruieren und die Welt retten, bevor es zu spät ist.<br><br>Erkunde eine riesige, offene Welt voller Geheimnisse, Rätsel und Gefahren. Von weitläufigen Ebenen über dichte Wälder bis hin zu schneebedeckten Bergen bietet Hyrule unzählige Möglichkeiten, deinen eigenen Weg zu finden und Abenteuer zu erleben.<br><br>Ob du hohe Berge erklimmst, durch gefährliche Gebiete schleichst oder dich direkt in den Kampf stürzt – jede Entscheidung liegt ganz bei dir. Deine Reise ist so frei und individuell wie nie zuvor.<br><br><b>Eine grenzenlose offene Welt</b><br><br>Gehe überall hin, wo du willst. Klettere auf Berge, gleite durch die Lüfte und entdecke versteckte Orte in einer lebendigen Welt voller Überraschungen und Geheimnisse.<br><br><b>Überlebe in der Wildnis</b><br><br>Sammle Ressourcen, koche Mahlzeiten und stelle Ausrüstung her, um dich auf deine Reise vorzubereiten. Das Wetter und die Umgebung beeinflussen dein Abenteuer und stellen dich vor neue Herausforderungen.<br><br><b>Dynamische Kämpfe</b><br><br>Nutze eine Vielzahl von Waffen, Bögen und Schilden, um dich gegen Gegner zu behaupten. Entwickle deine eigene Kampftechnik und passe dich jeder Situation an, um zu überleben.<br><br><b>Rätsel und Schreine</b><br><br>Entdecke zahlreiche Schreine und löse knifflige Rätsel, um deine Fähigkeiten zu verbessern und neue Kräfte zu erhalten.<br><br><b>Das Schicksal von Hyrule</b><br><br>Stelle dich der Bedrohung durch Ganon und rette das Königreich, während du die Geheimnisse deiner Vergangenheit enthüllst und dein Schicksal erfüllst.",
+			"image": "images/botw.jpg",
+			"images": [
+				"images/botw.jpg",
+				"images/botw2.jpg",
+				"images/botw3.jpg",
+				"images/botw4.jpg"
+			]
+		},
+		{
+			"id": 2,
+			"name": "Super Mario Odyssey",
+			"price": 39.99,
+			"description": "Ein kreatives Abenteuer voller Spaß und Entdeckungen.<br><br>Begleite Mario auf eine riesige Reise rund um die Welt, um Prinzessin Peach aus den Fängen von Bowser zu retten. Mit seinem neuen Begleiter Cappy erhält Mario völlig neue Fähigkeiten, die das klassische Gameplay auf spannende Weise erweitern.<br><br>Erkunde abwechslungsreiche Königreiche, von lebendigen Städten bis hin zu exotischen Landschaften. Jedes Gebiet steckt voller Geheimnisse, Herausforderungen und versteckter Monde, die darauf warten, entdeckt zu werden.<br><br>Nutze Cappys besondere Kräfte, um Gegner zu übernehmen und ihre Fähigkeiten zu nutzen. Verwandle dich in verschiedene Charaktere und löse Rätsel auf kreative Weise.<br><br><b>Eine Welt voller Möglichkeiten</b><br><br>Reise durch verschiedene Königreiche, die alle ihren eigenen Stil, eigene Bewohner und einzigartige Herausforderungen bieten. Überall gibt es Neues zu entdecken.<br><br><b>Neue Fähigkeiten mit Cappy</b><br><br>Wirf deine Mütze, um Gegner und Objekte zu übernehmen. Nutze ihre Fähigkeiten, um Rätsel zu lösen, Hindernisse zu überwinden und neue Wege zu finden.<br><br><b>Erkunde und sammle</b><br><br>Finde Power-Monde, versteckte Münzen und zahlreiche Geheimnisse in jeder Welt. Jeder Fund bringt dich deinem Ziel näher und schaltet neue Möglichkeiten frei.<br><br><b>Kreatives Gameplay</b><br><br>Kombiniere Sprünge, Bewegungen und Fähigkeiten, um komplexe Plattform-Herausforderungen zu meistern und deinen eigenen Spielstil zu entwickeln.<br><br><b>Rette das Königreich</b><br><br>Stelle dich Bowser und seinen Helfern in spannenden Kämpfen und verhindere seine Hochzeitspläne, um Prinzessin Peach zu retten.",
+			"image": "images/odyssey.jpg",
+			"images": [
+				"images/odyssey.jpg",
+				"images/odyssey2.jpg",
+				"images/odyssey3.jpg",
+				"images/odyssey4.jpg"
+			]
+		},
+		{
+			"id": 3,
+			"name": "Animal Crossing: New Horizons",
+			"price": 54.99,
+			"description": "Ein entspanntes Inselabenteuer voller Kreativität und Freiheit.<br><br>Starte ein neues Leben auf einer verlassenen Insel und gestalte dein eigenes Paradies in Animal Crossing: New Horizons. Sammle Ressourcen, baue dein Zuhause aus und erschaffe eine lebendige Gemeinschaft ganz nach deinen Vorstellungen.<br><br>Entdecke die Natur, angle Fische, fange Insekten und dekoriere deine Insel mit einer Vielzahl an Gegenständen. Jede Entscheidung liegt bei dir – erschaffe die Insel deiner Träume.<br><br>Im Laufe der Zeit wächst deine Insel, neue Bewohner ziehen ein und immer mehr Möglichkeiten eröffnen sich dir, dein kleines Paradies weiter auszubauen.<br><br><b>Gestalte deine eigene Insel</b><br><br>Forme die Landschaft, dekoriere dein Zuhause und baue Wege, Brücken und Plätze, um deine Insel ganz individuell zu gestalten.<br><br><b>Ein Leben im eigenen Tempo</b><br><br>Genieße ein entspanntes Spielerlebnis ohne Zeitdruck. Spiele wann und wie du möchtest und entdecke jeden Tag neue kleine Überraschungen.<br><br><b>Sammeln und entdecken</b><br><br>Fange Fische und Insekten, sammle Fossilien und entdecke saisonale Ereignisse, die deine Insel lebendig machen.<br><br><b>Freundliche Bewohner</b><br><br>Lerne einzigartige tierische Bewohner kennen, baue Freundschaften auf und gestalte gemeinsam mit ihnen deine Inselgemeinschaft.<br><br><b>Spiele mit Freunden</b><br><br>Besuche die Inseln anderer Spieler oder lade Freunde auf deine Insel ein, um gemeinsam zu spielen und eure Welten zu teilen.",
+			"image": "images/animal-crossing.jpg",
+			"images": [
+				"images/animal-crossing.jpg",
+				"images/animal-crossing2.jpg",
+				"images/animal-crossing3.jpg",
+				"images/animal-crossing4.jpg"
+			]
+		},
+		{
+			"id": 4,
+			"name": "Mario Kart 8 Deluxe",
+			"price": 59.99,
+			"description": "Rasante Renn-Action für die ganze Familie.<br><br>Steig ein und erlebe spannende Rennen in Mario Kart 8 Deluxe für Nintendo Switch. Fahre mit deinen Lieblingscharakteren aus dem Mario-Universum über verrückte Strecken voller Überraschungen und Hindernisse.<br><br>Nutze Power-Ups, Drifts und Abkürzungen, um deine Gegner zu überholen und als Erster ins Ziel zu kommen. Egal ob alleine oder mit Freunden – jedes Rennen ist voller Action und Spaß.<br><br>Mit neuen und bekannten Strecken sowie zusätzlichen Charakteren bietet Mario Kart 8 Deluxe das ultimative Rennspiel-Erlebnis für Anfänger und Profis.<br><br><b>Vielfältige Strecken</b><br><br>Rase über bunte, kreative Strecken mit einzigartigen Designs, dynamischen Elementen und überraschenden Wendungen.<br><br><b>Power-Ups und Items</b><br><br>Nutze klassische Items wie Panzer, Bananen und Blitze strategisch, um deine Gegner auszubremsen und dir den Sieg zu sichern.<br><br><b>Spannender Mehrspielermodus</b><br><br>Spiele lokal oder online mit Freunden und fordere Spieler aus aller Welt heraus. Perfekt für gemeinsame Gaming-Sessions.<br><br><b>Für Anfänger und Profis</b><br><br>Mit Fahrhilfen für Einsteiger und fortgeschrittenen Techniken für Profis bietet das Spiel für jeden die passende Herausforderung.<br><br><b>Endloser Spielspaß</b><br><br>Erlebe immer wieder neue Rennen, verbessere deine Zeiten und werde zum Champion auf jeder Strecke.",
+			"image": "images/kart8deluxe.jpg",
+			"images": [
+				"images/kart8deluxe.jpg",
+				"images/kart8deluxe2.jpg",
+				"images/kart8deluxe3.jpg",
+				"images/kart8deluxe4.jpg"
+			]
+		},
+		{
+			"id": 5,
+			"name": "Pokémon: Let’s Go, Pikachu/Evee!",
+			"price": 49.99,
+			"description": "Ein klassisches Pokémon-Abenteuer in neuem Gewand.<br><br>Begib dich auf eine Reise durch die Kanto-Region und erlebe ein neu interpretiertes Pokémon-Abenteuer in Pokémon: Let’s Go, Pikachu! und Let’s Go, Evoli! Fange, trainiere und sammle Pokémon, während du dein Team aufbaust und zum Pokémon-Meister wirst.<br><br>Begleitet wirst du von Pikachu oder Evoli, die dich auf deiner Reise unterstützen und mit dir wachsen. Gemeinsam erkundet ihr Städte, Wälder und Höhlen voller Geheimnisse und Herausforderungen.<br><br>Mit einer Mischung aus klassischen Elementen und neuen Spielmechaniken bietet dieses Abenteuer sowohl neuen Spielern als auch erfahrenen Pokémon-Fans ein zugängliches und unterhaltsames Erlebnis.<br><br><b>Erkunde die Kanto-Region</b><br><br>Reise durch bekannte Orte, entdecke versteckte Wege und begegne legendären Pokémon in einer liebevoll gestalteten Welt.<br><br><b>Fange Pokémon auf neue Weise</b><br><br>Nutze Bewegungssteuerung oder klassische Eingaben, um Pokémon zu fangen. Das Fangsystem wurde modernisiert und bietet ein intuitives Spielerlebnis.<br><br><b>Dein treuer Begleiter</b><br><br>Pikachu oder Evoli begleiten dich auf deiner Reise, reagieren auf deine Aktionen und können individuell angepasst werden.<br><br><b>Spiele gemeinsam</b><br><br>Teile dir ein Joy-Con mit einem Freund und erlebt das Abenteuer zusammen im Koop-Modus.<br><br><b>Werde zum Pokémon-Meister</b><br><br>Besiege Arenaleiter, sammle Orden und stelle dich der Pokémon-Liga, um dein Können unter Beweis zu stellen.",
+			"image": "images/eeve&pika.jpg",
+			"images": [
+				"images/eeve&pika.jpg",
+				"images/eeve&pika2.jpg",
+				"images/eeve&pika3.jpg",
+				"images/eeve&pika4.jpg"
+			]
+		}
+	],
+	"konsolen": [
+		{
+			"id": 1,
+			"name": "PlayStation 5",
+			"price": 579.99,
+			"description": "Die PlayStation 5 bietet atemberaubende Grafik und blitzschnelle Ladezeiten.<br><br>Erlebe die nächste Generation des Gamings mit der PS5. Mit ihrer leistungsstarken Hardware, 4K-Grafik und innovativen Controllern wie dem DualSense bietet sie ein immersives Spielerlebnis.<br><br>Genieße Spiele wie Spider-Man 2, God of War Ragnarök und viele mehr in voller Pracht. Die SSD sorgt für nahezu sofortige Ladezeiten, und der 3D-Audio-Controller macht jedes Spiel lebendiger.<br><br><b>Leistung der nächsten Generation</b><br><br>Mit einem AMD Zen 2 Prozessor und einer Radeon RDNA 2 GPU liefert die PS5 beeindruckende Leistung für 4K-Gaming und Ray-Tracing.<br><br><b>Umfangreiche Bibliothek</b><br><br>Zugang zu Hunderten von PS4- und PS5-Spielen, einschließlich Abwärtskompatibilität und exklusiven Titeln.<br><br><b>Soziales Gaming</b><br><br>Spiele online mit Freunden, teile Screenshots und Videos und bleibe mit der Community verbunden.<br><br><b>Zukunftssicher</b><br><br>Regelmäßige Updates und neue Funktionen halten die Konsole auf dem neuesten Stand.",
+			"image": "images/ps5.jpg",
+			"images": [
+				"images/ps5.jpg",
+				"images/ps5-2.jpg",
+				"images/ps5-3.jpg",
+				"images/ps5-4.jpg"
+			]
+		},
+		{
+			"id": 2,
+			"name": "Xbox Series X",
+			"price": 549.99,
+			"description": "Die Xbox Series X ist die leistungsstärkste Konsole für ultimatives Gaming.<br><br>Entdecke die Power der Xbox Series X mit 4K-Gaming, 120 FPS und Quick Resume. Spiele deine Lieblingsspiele in atemberaubender Qualität und genieße eine riesige Bibliothek an Titeln.<br><br>Mit Xbox Game Pass hast du Zugang zu über 100 Spielen, und die Abwärtskompatibilität ermöglicht es dir, alte Xbox-Spiele zu spielen.<br><br><b>Höchste Leistung</b><br><br>AMD Zen 2 und RDNA 2 Architektur für flüssiges 4K-Gaming und Ray-Tracing.<br><br><b>Umfangreicher Service</b><br><br>Xbox Game Pass, EA Play und mehr für endlosen Spielspaß.<br><br><b>Schnell und effizient</b><br><br>SSD für extrem kurze Ladezeiten und nahtloses Gameplay.<br><br><b>Cross-Play</b><br><br>Spiele mit Freunden auf verschiedenen Plattformen.",
+			"image": "images/xbox.jpg",
+			"images": [
+				"images/xbox.jpg",
+				"images/xbox2.jpg",
+				"images/xbox3.jpg",
+				"images/xbox4.jpg"
+			]
+		},
+		{
+			"id": 3,
+			"name": "Nintendo Switch",
+			"price": 199.99,
+			"description": "Die Nintendo Switch bietet ein verbessertes Display und mehr Komfort.<br><br>Spiele überall und jederzeit mit der Nintendo Switch OLED. Das 7-Zoll-OLED-Display bietet lebendige Farben und tiefe Schwarztöne für ein besseres Spielerlebnis.<br><br>Mit einem erweiterbaren Stand und verbesserter Audioqualität ist sie perfekt für Zuhause und unterwegs. Genieße Titel wie The Legend of Zelda: Breath of the Wild, Super Mario Odyssey und Animal Crossing.<br><br><b>Flexibles Design</b><br><br>Spiele im Handheld-Modus, am TV oder im Tabletop-Modus.<br><br><b>Verbesserte Bildqualität</b><br><br>OLED-Display für schärfere Bilder und bessere Kontraste.<br><br><b>Lange Akkulaufzeit</b><br><br>Bis zu 9 Stunden Spielzeit für ununterbrochenen Spaß.<br><br><b>Große Spielauswahl</b><br><br>Zugang zu Hunderten von Spielen für alle Altersgruppen.",
+			"image": "images/switch.jpg",
+			"images": [
+				"images/switch.jpg",
+				"images/switch-2.jpg",
+				"images/switch-3.jpg",
+				"images/switch-4.jpg"
+			]
+		},
+		{
+			"id": 4,
+			"name": "PlayStation 4",
+			"price": 189.99,
+			"description": "Die PlayStation 4 Slim ist kompakt und leistungsstark für Gaming zu Hause.<br><br>Genieße eine riesige Bibliothek an PS4-Spielen mit der schlanken PS4 Slim. Mit 1TB Speicherplatz hast du genug Raum für deine Sammlung.<br><br>Spiele online, teile Inhalte und erlebe exklusive Titel wie The Last of Us Part II und God of War.<br><br><b>Kompaktes Design</b><br><br>Kleinere Größe für mehr Flexibilität in deinem Setup.<br><br><b>Umfangreiche Bibliothek</b><br><br>Zugang zu Tausenden von Spielen und PS Plus Vorteilen.<br><br><b>Multimedia-Funktionen</b><br><br>Stream Netflix, YouTube und mehr direkt auf der Konsole.<br><br><b>Einfache Bedienung</b><br><br>Benutzerfreundliche Oberfläche und intuitive Steuerung.",
+			"image": "images/ps4.jpg",
+			"images": [
+				"images/ps4.jpg",
+				"images/ps4-2.jpg",
+				"images/ps4-3.jpg",
+				"images/ps4-4.jpg"
+			]
+		},
+		{
+			"id": 5,
+			"name": "Nintendo Switch 2",
+			"price": 449.99,
+			"description": "Die Nintendo Switch 2 bietet ein verbessertes Display und mehr Komfort.<br><br>Spiele überall und jederzeit mit der Nintendo Switch 2. Das 7-Zoll-OLED-Display bietet lebendige Farben und tiefe Schwarztöne für ein besseres Spielerlebnis.<br><br>Mit einem erweiterbaren Stand und verbesserter Audioqualität ist sie perfekt für Zuhause und unterwegs. Genieße Titel wie The Legend of Zelda: Breath of the Wild, Super Mario Odyssey und Animal Crossing.<br><br><b>Flexibles Design</b><br><br>Spiele im Handheld-Modus, am TV oder im Tabletop-Modus.<br><br><b>Verbesserte Bildqualität</b><br><br>OLED-Display für schärfere Bilder und bessere Kontraste.<br><br><b>Lange Akkulaufzeit</b><br><br>Bis zu 9 Stunden Spielzeit für ununterbrochenen Spaß.<br><br><b>Große Spielauswahl</b><br><br>Zugang zu Hunderten von Spielen für alle Altersgruppen.",
+			"image": "images/switch2.jpg",
+			"images": [
+				"images/switch2.jpg",
+				"images/switch2-2.jpg",
+				"images/switch2-3.jpg",
+				"images/switch2-4.jpg"
+			]
+		}
+	],
+	"Zubehör": [
+		{
+			"id": 1,
+			"name": "DualSense Wireless Controller",
+			"price": 69.99,
+			"description": "Der offizielle Controller für die PlayStation 5 mit innovativen Funktionen.<br><br>Erlebe ein neues Level an Immersion mit dem DualSense Wireless Controller. Mit haptischem Feedback, adaptiven Triggern und einem integrierten Mikrofon bietet er ein einzigartiges Spielerlebnis.<br><br>Der Controller ist ergonomisch gestaltet und bietet eine verbesserte Akkulaufzeit. Perfekt für lange Gaming-Sessions und kompatibel mit einer Vielzahl von Spielen.<br><br><b>Haptisches Feedback</b><br><br>Fühle die Welt um dich herum mit präzisem haptischem Feedback, das jede Aktion lebendig macht.<br><br><b>Adaptive Trigger</b><br><br>Erlebe variable Widerstände in den Triggern, die sich je nach Spielgeschehen anpassen.<br><br><b>Integriertes Mikrofon</b><br><br>Kommuniziere mit Freunden ohne zusätzliches Headset dank des eingebauten Mikrofons.<br><br><b>Ergonomisches Design</b><br><br>Genieße Komfort und Kontrolle mit einem Design, das auf lange Gaming-Sessions ausgelegt ist.",
+			"image": "images/dualsense.jpg",
+			"images": [
+				"images/dualsense.jpg",
+				"images/dualsense2.jpg",
+				"images/dualsense3.jpg",
+				"images/dualsense4.jpg"
+			]
+		},
+		{
+			"id": 2,
+			"name": "Sony Pulse 3D Wireless Headset",
+			"price": 99.99,
+			"description": "Das offizielle kabellose Headset für die PlayStation 5 mit 3D-Audio-Technologie.<br><br>Erlebe immersives 3D-Audio mit dem Sony Pulse 3D Wireless Headset. Entwickelt speziell für die PS5, bietet es kristallklare Kommunikation und beeindruckenden Sound.<br><br>Mit bis zu 12 Stunden Akkulaufzeit und komfortablem Design ist es perfekt für lange Gaming-Sessions. Das Headset ist leicht, faltbar und bietet eine einfache Einrichtung.<br><br><b>3D-Audio-Technologie</b><br><br>Höre jeden Schritt und jedes Geräusch in 3D für ein realistisches Spielerlebnis.<br><br><b>Kristallklare Kommunikation</b><br><br>Integriertes Mikrofon mit Rauschunterdrückung für klare Sprachkommunikation.<br><br><b>Lange Akkulaufzeit</b><br><br>Bis zu 12 Stunden Spielzeit pro Ladung für ununterbrochenen Spaß.<br><br><b>Komfortables Design</b><br><br>Leicht und bequem für stundenlanges Tragen, mit weichen Ohrpolstern.",
+			"image": "images/pulse3d.jpg",
+			"images": [
+				"images/pulse3d.jpg",
+				"images/pulse3d2.jpg",
+				"images/pulse3d3.jpg",
+				"images/pulse3d4.jpg"
+			]
+		},
+		{
+			"id": 3,
+			"name": "Xbox Wireless Headset",
+			"price": 89.99,
+			"description": "Das offizielle kabellose Headset für Xbox Series X|S und Xbox One mit Windows Sonic.<br><br>Tauche ein in die Welt des Gamings mit dem Xbox Wireless Headset. Es bietet Windows Sonic für räumliches Audio und ein abnehmbares Boom-Mikrofon für klare Kommunikation.<br><br>Kompatibel mit Xbox Series X|S, Xbox One und Windows 10 PCs. Mit bis zu 15 Stunden Akkulaufzeit und komfortablem Design.<br><br><b>Windows Sonic Audio</b><br><br>Erlebe räumliches 3D-Audio für präzise Soundlokalisierung.<br><br><b>Abnehmbares Mikrofon</b><br><br>Schalte das Mikrofon stumm oder entferne es für Privatsphäre.<br><br><b>Lange Akkulaufzeit</b><br><br>Bis zu 15 Stunden Spielzeit für ausgedehnte Sessions.<br><br><b>Komfort und Qualität</b><br><br>Weiche Ohrpolster und leichtes Design für maximalen Komfort.",
+			"image": "images/xboxheadset.jpg",
+			"images": [
+				"images/xboxheadset.jpg",
+				"images/xboxheadset2.jpg",
+				"images/xboxheadset3.avif",
+				"images/xboxheadset4.jpg"
+			]
+		},
+		{
+			"id": 4,
+			"name": "Gaming Controller Charging Dock",
+			"price": 29.99,
+			"description": "Eine praktische Ladestation für bis zu 4 Controller gleichzeitig.<br><br>Halte deine Controller immer bereit mit diesem Gaming Controller Charging Dock. Es lädt bis zu 4 Controller gleichzeitig auf und bietet eine kompakte Lagerlösung.<br><br>Kompatibel mit DualSense, Xbox Wireless und anderen gängigen Controllern. Mit LED-Anzeigen für Ladestatus und USB-C-Anschlüssen.<br><br><b>Mehrfachladung</b><br><br>Lade bis zu 4 Controller gleichzeitig für effiziente Energieversorgung.<br><br><b>LED-Anzeigen</b><br><br>Siehe den Ladestatus jedes Controllers auf einen Blick.<br><br><b>Kompaktes Design</b><br><br>Schont Platz auf deinem Schreibtisch und bietet sicheren Halt.<br><br><b>Breite Kompatibilität</b><br><br>Unterstützt verschiedene Controller-Typen für Flexibilität.",
+			"image": "images/chargingdock.jpg",
+			"images": ["images/chargingdock.jpg", "images/chargingdock2.jpg"]
+		}
+	]
+}

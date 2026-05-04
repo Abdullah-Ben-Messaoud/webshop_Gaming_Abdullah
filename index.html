@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="de">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>GameShop - Videospiele Webshop</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<header>
+			<h1>GameShop</h1>
+			<nav>
+				<button id="burger-menu-btn" onclick="toggleMenu()">☰</button>
+				<ul id="nav-menu" style="display: none">
+					<li><a href="index.html">Home</a></li>
+					<li><a href="konsolen.html">Konsolen</a></li>
+					<li><a href="zubehoer.html">Zubehör</a></li>
+					<li><a href="physische-spiele.html">Physische Spiele</a></li>
+					<li><a href="kontakt.html">Kontakt</a></li>
+				</ul>
+			</nav>
+		</header>
+
+		<main>
+			<h2>Willkommen bei GameShop!</h2>
+			<p>
+				Entdecke die neuesten Videospiele, Zubehör und Merchandise für Gamer.
+				Hier findest du alles, was dein Gaming-Erlebnis verbessert.
+			</p>
+			<p>Wähle eine Kategorie aus dem Menü, um zu starten.</p>
+
+			<section id="featured-products">
+				<h2>beliebte Produkte</h2>
+				<div class="products-grid" id="beliebte-products"></div>
+			</section>
+		</main>
+
+		<footer>
+			<div class="footer-content">
+				<p>&copy; 2026 GameShop. Alle Rechte vorbehalten.</p>
+				<div>
+					<p class="newsletter-text">
+						<strong>Newsletter abonnieren</strong><br />Bleibe informiert über
+						neue Produkte, Angebote und exklusive Deals.
+					</p>
+					<form
+						class="newsletter-form"
+						onsubmit="
+							event.preventDefault();
+							subscribeNewsletter();
+						"
+					>
+						<input
+							id="newsletter-email"
+							type="email"
+							placeholder="E-Mail eingeben"
+							required
+						/>
+						<button type="submit">Anmelden</button>
+					</form>
+					<p class="newsletter-disclaimer">
+						Mit der Anmeldung bestätigst du, dass wir dir gelegentlich E-Mails
+						zu Angeboten schicken dürfen.
+					</p>
+				</div>
+			</div>
+		</footer>
+
+		<script>
+			function toggleMenu() {
+				const menu = document.getElementById("nav-menu");
+				if (menu.style.display === "none") {
+					menu.style.display = "block";
+				} else {
+					menu.style.display = "none";
+				}
+			}
+
+			fetch("products.json")
+				.then((response) => response.json())
+				.then((data) => {
+					const featured = [
+						{ category: "Zubehör", id: 2 },
+						{ category: "konsolen", id: 1 },
+						{ category: "xbox", id: 1 },
+						{ category: "playstation", id: 1 },
+						{ category: "nintendo", id: 1 },
+					];
+
+					renderFeaturedProducts(featured, data);
+				})
+				.catch((error) =>
+					console.error("Error loading featured products:", error),
+				);
+
+			function renderFeaturedProducts(featuredItems, data) {
+				const container = document.getElementById("beliebte-products");
+				featuredItems.forEach((item) => {
+					const categoryProducts = data[item.category];
+					if (!categoryProducts) return;
+
+					const product = categoryProducts.find((p) => p.id === item.id);
+					if (!product) return;
+
+					const card = document.createElement("div");
+					card.className = "product-card featured-card";
+
+					const imagePath =
+						product.image && product.image.trim() !== ""
+							? product.image
+							: "images/placeholder.jpg";
+
+					card.innerHTML = `
+						<a href="detail.html?console=${encodeURIComponent(item.category)}&id=${product.id}" class="product-link">
+							<div class="product-image-wrapper">
+								<img src="${imagePath}" alt="${product.name}" class="product-image">
+								<span class="corner-text">Details</span>
+							</div>
+							<h4>${product.name}</h4>
+							<p class="product-price">Preis: CHF ${product.price}</p>
+						</a>
+					`;
+
+					container.appendChild(card);
+				});
+			}
+			function subscribeNewsletter() {
+				const emailField = document.getElementById("newsletter-email");
+				const email = emailField?.value.trim();
+				if (!email) return;
+				alert(
+					`Danke! Die Anmeldung mit ${email} wurde gespeichert. Wir halten dich über News und Angebote auf dem Laufenden.`,
+				);
+				if (emailField) emailField.value = "";
+			}
+		</script>
+	</body>
+</html>
