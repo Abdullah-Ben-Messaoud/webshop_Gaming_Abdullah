@@ -117,10 +117,14 @@
 					const card = document.createElement("div");
 					card.className = "product-card konsolen-card";
 					card.dataset.category = category;
-			const imagePath =
-				product.image && product.image.trim() !== ""
-					? product.image
-					: "images/placeholder.jpg";
+
+					const imagePath =
+						product.image && product.image.trim() !== ""
+							? product.image
+							: "images/placeholder.jpg";
+
+					card.innerHTML = `
+						<a href="detail.html?console=${category}&id=${product.id}" class="product-link">
 							<div class="product-image-wrapper">
 								<img src="${imagePath}" alt="${product.name}" class="product-image">
 								<span class="corner-text">Details</span>
@@ -134,7 +138,7 @@
 					container.appendChild(card);
 				});
 			}
-			function applySearch() {
+function applySearch() {
 				const query =
 					document
 						.getElementById("site-search-input")
